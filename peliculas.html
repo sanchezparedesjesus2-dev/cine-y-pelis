@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Películas — Cine & Juegos</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Cine<span>&</span>Juegos</a>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="peliculas.html" class="active">Películas</a>
+        <a href="videojuegos.html">Videojuegos</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Películas</h1>
+    <p>Lista simple de películas con fichas.</p>
+
+    <section class="list">
+      <article class="list-item">
+        <h3>Título 1 (Año)</h3>
+        <p>Género · Duración · Breve reseña.</p>
+      </article>
+
+      <article class="list-item">
+        <h3>Título 2 (Año)</h3>
+        <p>Género · Duración · Breve reseña.</p>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year2"></span> Cine & Juegos</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year2').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

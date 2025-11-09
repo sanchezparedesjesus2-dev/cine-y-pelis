@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contacto — Cine & Juegos</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Cine<span>&</span>Juegos</a>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="peliculas.html">Películas</a>
+        <a href="videojuegos.html">Videojuegos</a>
+        <a href="contacto.html" class="active">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Contacto</h1>
+    <p>Escribe tu mensaje y lo revisamos (este formulario es estático — sin backend).</p>
+
+    <form id="contactForm" class="contact-form" onsubmit="return handleSubmit(event)">
+      <label>Nombre
+        <input type="text" name="name" required />
+      </label>
+
+      <label>Email
+        <input type="email" name="email" required />
+      </label>
+
+      <label>Mensaje
+        <textarea name="message" rows="5" required></textarea>
+      </label>
+
+      <button class="btn" type="submit">Enviar</button>
+      <p id="result" class="result"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year4"></span> Cine & Juegos</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
